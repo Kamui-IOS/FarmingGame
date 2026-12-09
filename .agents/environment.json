@@ -1,0 +1,3 @@
+{
+  "install": "./scripts/tasks.sh setup && node scripts/check-structure.cjs"
+}
