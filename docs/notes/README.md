@@ -9,4 +9,6 @@ Dưới đây là các ghi chú quan trọng liên quan đến dự án FarmingG
 - **Kế hoạch và tiến độ**: Các kế hoạch và tiến độ thực hiện dự án sẽ được cập nhật trong thư mục `docs/plans`.
 - **Tài liệu kiểm thử**: Tài liệu kiểm thử sẽ được lưu trong thư mục `docs/testing` để đảm bảo chất lượng sản phẩm.
 
-Hãy đảm bảo cập nhật ghi chú này thường xuyên để phản ánh tình hình hiện tại của dự án.
+## Danh sách bài học & Xử lý sự cố
+
+- [Khắc phục lỗi không đăng nhập được Unity ID / Unity Hub & Tải thẳng Unity 6 trên macOS Intel (2026-12-09)](2026-12-09-khac-phuc-loi-login-va-cai-unity-6-macos.md) — Tải thẳng từ Download Archive không cần login và 3 bước sửa lỗi kẹt OAuth `unityhub://` trên Mac.

@@ -2,10 +2,8 @@
 
 ## Danh sách kế hoạch
 
-- [Kế hoạch MVP (2026-12-03)](2026-12-03-mvp-app-ve-nhac.md) — Hoàn thành Giai đoạn 1–4.
-- [Kế hoạch Mở rộng V2 (2026-12-04)](2026-12-04-ke-hoach-mo-rong-v2.md) — Đã hoàn thành V2 (đa nét, 6 đường nâng cao, màn hình & lưu trữ cục bộ).
-- [Kế hoạch Import Remix & Thang âm 7/12 nốt (2026-12-06)](2026-12-06-import-remix-va-mo-rong-thang-am.md) — Đề xuất mới (chờ duyệt triển khai).
-- [Kế hoạch Phát hành App Store v1.0.0 (2026-12-06)](2026-12-06-ke-hoach-phat-hanh-app-store-v1.md) — Đề xuất chuẩn bị phát hành iOS v1.0.0.
+- [Kế hoạch Thế giới Mở 3D Tả thực kiểu GTA trên Unity 6 URP (2026-12-09)](2026-12-09-ke-hoach-3d-the-gioi-mo-unity.md) — Kế hoạch hiện hành (chờ duyệt triển khai sang `app/`).
+- [Kế hoạch MVP: Lát cắt Đồng ruộng Lúa nước trên Map mở 3D Web (2026-12-09)](2026-12-09-mvp-dong-ruong.md) — Đã thay thế khi chuyển sang Unity 6 URP ([ADR 0002](../decisions/0002-chuyen-sang-unity-3d-urp-csharp.md)).
 
 Dưới đây là cấu trúc chuẩn cho các kế hoạch của dự án:
 

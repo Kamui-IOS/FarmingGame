@@ -9,4 +9,6 @@ Tài liệu này chứa các thông tin và kết quả nghiên cứu liên quan
 - **Kết quả**: Tóm tắt các phát hiện chính và kết quả đạt được từ nghiên cứu.
 - **Tài liệu tham khảo**: Danh sách các tài liệu, bài báo và nguồn thông tin đã được tham khảo trong quá trình nghiên cứu.
 
-Vui lòng cập nhật tài liệu này khi có thông tin mới hoặc khi có các nghiên cứu bổ sung.
+## Danh sách nghiên cứu
+
+- [Khảo sát Repo Mã nguồn mở & Xu hướng Làm Game 3D Thế giới mở / Nông trại (2026-12-09)](2026-12-09-khao-sat-repo-va-xu-huong-game-3d.md) — Tổng hợp các repo MIT/Apache-2.0 cho Unity 6 & UE5, nguồn PBR CC0, cầu nối AI MCP và 4 ưu tiên thiết kế học từ *Farming Simulator 25*.

@@ -14,19 +14,22 @@ Tài liệu này mô tả quy trình và phương pháp kiểm thử cho dự á
 3. **Kiểm thử hệ thống (System Testing)**: Kiểm tra toàn bộ hệ thống để đảm bảo nó đáp ứng yêu cầu.
 4. **Kiểm thử chấp nhận (Acceptance Testing)**: Đảm bảo sản phẩm đáp ứng yêu cầu của người dùng cuối.
 
-## Công cụ kiểm thử
+## Công cụ và Lệnh kiểm thử
 
-- Sử dụng các thư viện kiểm thử như Jest hoặc Mocha cho kiểm thử đơn vị.
-- Sử dụng các công cụ tự động hóa kiểm thử cho kiểm thử tích hợp và hệ thống.
+- **Unit & Integration Test tầng Lõi (`FarmingGame.Core`)**: Dùng **xUnit** trên **.NET SDK** (`app/DotNet~/`) để kiểm thử tự động toàn bộ quy tắc đất, thủy lợi, sinh trưởng lúa, phương tiện máy cày và cấu hình phần cứng mà không cần bật giao diện đồ họa Unity Editor.
+- **PlayMode / EditMode Test trên máy cá nhân**: Dùng **Unity Test Framework** trực tiếp trong Unity 6 Editor cho va chạm vật lý `WheelCollider`, `Cinemachine` và UI.
+- **Lệnh chạy chuẩn từ thư mục gốc**:
+  - `./scripts/tasks.sh test` — chạy bộ kiểm thử tự động tầng lõi.
+  - `./scripts/tasks.sh lint` — kiểm tra cấu trúc dự án (`node scripts/check-structure.cjs`) và biên dịch C# nghiêm ngặt (`-warnaserror`).
+  - `./scripts/tasks.sh build` — kiểm tra biên dịch toàn bộ solution C#.
 
 ## Quy trình kiểm thử
 
-1. Viết test case cho từng chức năng.
-2. Chạy các bài kiểm thử và ghi lại kết quả.
-3. Sửa lỗi nếu có và chạy lại kiểm thử.
-4. Đảm bảo tất cả các bài kiểm thử đều thành công trước khi phát hành.
+1. Mọi quy tắc canh tác, thủy lợi, thời gian và thông số phương tiện mới phải đặt ở `FarmingGame.Core` và có bài test tương ứng trong `app/DotNet~/FarmingGame.Core.Tests/`.
+2. Khi sửa lỗi, tuân thủ quy trình ghi nguyên nhân gốc và viết test tái hiện lỗi trước khi sửa.
+3. Đảm bảo `./scripts/tasks.sh lint` và `./scripts/tasks.sh test` đều đạt `0` lỗi trước khi chốt phiên.
 
-## Tài liệu tham khảo
+## Tài liệu liên quan
 
-- [Hướng dẫn kiểm thử](docs/testing/guidelines.md)
-- [Kế hoạch kiểm thử](docs/plans/testing-plan.md)
+- [Kiến trúc dự án Unity 3D trong `app/`](../architecture/README.md)
+- [Kế hoạch Thế giới Mở 3D Tả thực kiểu GTA trên Unity 6 URP](../plans/2026-12-09-ke-hoach-3d-the-gioi-mo-unity.md)

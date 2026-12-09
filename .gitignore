@@ -1,0 +1,45 @@
+# Unity generated folders (inside app/)
+/[Aa]pp/[Ll]ibrary/
+/[Aa]pp/[Tt]emp/
+/[Aa]pp/[Oo]bj/
+/[Aa]pp/[Bb]uild/
+/[Aa]pp/[Bb]uilds/
+/[Aa]pp/[Ll]ogs/
+/[Aa]pp/[Uu]ser[Ss]ettings/
+/[Aa]pp/[Mm]emoryCaptures/
+/[Aa]pp/[Rr]ecordings/
+
+# Unity IDE & auto-generated root project files
+/[Aa]pp/.vs/
+/[Aa]pp/.vscode/
+/[Aa]pp/*.csproj
+/[Aa]pp/*.sln
+/[Aa]pp/*.suo
+/[Aa]pp/*.user
+/[Aa]pp/*.userprefs
+/[Aa]pp/*.pidb
+/[Aa]pp/*.booproj
+/[Aa]pp/*.svd
+/[Aa]pp/*.pdb
+/[Aa]pp/*.mdb
+/[Aa]pp/*.opendb
+/[Aa]pp/*.VC.db
+
+# .NET CLI build outputs (inside app/DotNet~/)
+/[Aa]pp/DotNet~/ **/bin/
+/[Aa]pp/DotNet~/ **/obj/
+**/bin/
+**/obj/
+TestResults/
+
+# Node / tooling / OS / logs
+node_modules/
+*.log
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local secrets
+.env
+.env.*
+!.env.example

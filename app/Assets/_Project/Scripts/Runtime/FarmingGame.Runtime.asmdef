@@ -1,0 +1,19 @@
+{
+  "name": "FarmingGame.Runtime",
+  "rootNamespace": "FarmingGame.Runtime",
+  "references": [
+    "FarmingGame.Core",
+    "Unity.Cinemachine",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

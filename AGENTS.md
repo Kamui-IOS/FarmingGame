@@ -2,7 +2,7 @@
 
 Loại: game. Khởi tạo 2026-12-09 từ bộ khung Base. Quy tắc chung (ngôn ngữ, an toàn lệnh, bảo mật, test) ở instruction cá nhân; mục Ranh giới là bản rút gọn cho agent khác.
 
-Công nghệ: chưa chốt (chọn engine/nền tảng ở Giai đoạn 1 và ghi vào `docs/decisions`).
+Công nghệ: Unity 6 3D (URP Forward+ cho PC & iOS/Android), C#, Cinemachine 3, Input System, .NET 8 + xUnit cho test lõi ([ADR 0002](docs/decisions/0002-chuyen-sang-unity-3d-urp-csharp.md)).
 
 ## Bản đồ
 

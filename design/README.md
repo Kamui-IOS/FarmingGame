@@ -9,4 +9,6 @@ Thư mục này chứa các tài liệu liên quan đến thiết kế của d�
 - **Tokens**: Các giá trị thiết kế có thể tái sử dụng trong toàn bộ dự án.
 - **Copy**: Nội dung văn bản được sử dụng trong ứng dụng.
 
-Vui lòng tham khảo các tài liệu chi tiết trong các thư mục con để biết thêm thông tin.
+## Tài liệu thiết kế hiện có
+
+- [Thế giới Mở 3D Tả thực — Đồng Ruộng Lúa Nước](dong-ruong-lua-nuoc.md) — Thiết kế camera góc nhìn thứ 3 `360°` kiểu GTA, thế giới mở `500m × 500m`, lái máy cày kết hợp làm đồng, vật liệu PBR và Radar HUD cho PC & Mobile.
